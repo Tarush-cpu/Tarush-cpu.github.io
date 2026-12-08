@@ -1,56 +1,67 @@
 /**
  * INKDROP HERITAGE COLLECTION
- * Collection Filter + PDP View + Pinned Static Scroll-to-Unbox & Video Scrub Engine
+ * Hero Product Slider + Complete Client Specifications PDP + Continuous Video/Showcase Engine
  */
 
 document.addEventListener('DOMContentLoaded', () => {
   // --------------------------------------------------------------------------
-  // 1. Product Catalog Data (Only the 2 InkDrop Editions)
+  // 1. Authentic Product Catalog Data (Client Specifications)
   // --------------------------------------------------------------------------
   const PRODUCTS = {
     prachin: {
       id: 'prachin',
       title: 'PRACHIN NAKASHI EDITION',
-      subtitle: 'Antique Filigree Bronze • Sculpted Temple-Arch Box',
-      price: 4499,
+      subtitle: 'Cultural, Heritage, Nakashi Craft • Traditional Indian Art',
       image: 'assets/prachin-nakashi.jpg',
       videoSrc: 'assets/prachin-nakashi.mp4',
-      motto: 'PRACHIN NAKASHI • TEMPLE ARCH FILIGREE',
+      motto: 'INCLUDES 1 ROLLER PEN, 1 BOOKMARK & 1 NOTE CARD',
+      included: '1 Roller Pen, 1 Bookmark, 1 Note Card',
+      highlights: ['Roller Ball Pen', '0.7mm Super Fine', 'Blue Liquid Ink', '32g Metal Body'],
       description:
-        'Inspired by ancient Indian temple stonework, the Prachin Nakashi Edition wraps a solid brass chassis in intricate antique bronze filigree. Presented in a sculpted sandstone-arch keepsake box.',
-      specs: [
-        '<strong>Finish:</strong> Hand-etched antique copper-bronze filigree over obsidian resin',
-        '<strong>Weight:</strong> 42.8g golden-ratio balanced brass body',
-        '<strong>Nib & Feed:</strong> 18K gold-plated German point with sapphire-blue ink converter',
-        '<strong>Box:</strong> Sculpted sandstone-cream temple-arch presentation case'
-      ],
+        'The INKDROP Prachin Nakashi Edition Premium Roller Ball Pen is a writing instrument that beautifully blends traditional artistry with modern functionality. Featuring smooth-flowing blue ink and a precision German roller refill, this pen delivers a consistently fluid and effortless writing experience with every stroke. Inspired by ancient Indian art forms, it includes a thoughtfully designed bookmark and note card—an ideal keepsake for professionals, students, and art enthusiasts.',
       capGradient: 'linear-gradient(180deg, #9f673b 0%, #3d2111 45%, #7d4a26 100%)',
-      barrelGradient: 'linear-gradient(180deg, #a86f42 0%, #3d2111 48%, #83502b 100%)'
+      barrelGradient: 'linear-gradient(180deg, #a86f42 0%, #3d2111 48%, #83502b 100%)',
+      gallery: [
+        { local: 'assets/prachin-nakashi.jpg', driveId: '', label: 'Studio Packaging' },
+        { local: 'assets/gallery/nakashi-1.jpg', driveId: '1-9HiIly5j91fq3nvp6fyhUDWB01vcJ_h', label: 'Nakashi View 1' },
+        { local: 'assets/gallery/nakashi-2.jpg', driveId: '15bw1n9wbRWg4O-nRC7mu2u2QcQvxGMkv', label: 'Nakashi View 2' },
+        { local: 'assets/gallery/nakashi-3.jpg', driveId: '1g9BefeV5CcDrVYkWvNzWDl0qPl4dPZHN', label: 'Nakashi View 3' },
+        { local: 'assets/gallery/nakashi-4.jpg', driveId: '1F8l1Y_6LCtjRSuDDvWrBWxm6YXuvGNju', label: 'Nakashi View 4' },
+        { local: 'assets/gallery/nakashi-5.jpg', driveId: '1W8pAE6JxYnWBtkt1HFz372lMWgTI1x3b', label: 'Nakashi View 5' },
+        { local: 'assets/gallery/nakashi-6.jpg', driveId: '1REgHnq7Gafizaz1d9EQEL70C70OWaF_u', label: 'Nakashi View 6' },
+        { local: 'assets/gallery/nakashi-7.jpg', driveId: '1Xpoe--ZoPqT5Wh93kjfTyTOarMMGgKVR', label: 'Nakashi View 7' }
+      ]
     },
     viraasat: {
       id: 'viraasat',
       title: 'VIRAASAT EDITION',
-      subtitle: 'Heritage Rosewood & Gold • Classical Collector Box',
-      price: 3999,
+      subtitle: 'Traditional Indian Heritage • Vintage, Royal & Artistic Design',
       image: 'assets/viraasat.jpg',
       videoSrc: '',
-      motto: 'VIRAASAT • WHERE TRADITION WRITES TIMELESS TALES',
+      motto: 'VIRAASAT • INCLUDES 1 ROLLER PEN, 1 BOOKMARK & 1 NOTE CARD',
+      included: '1 Roller Pen, 1 Bookmark, 1 Note Card',
+      highlights: ['Roller Ball Pen', '0.7mm Super Fine', 'Blue Liquid Ink', '32g Metal Body'],
       description:
-        'A tribute to India’s eternal heritage. The Viraasat Edition pairs a warm rosewood-toned silhouette with crisp gold trim and a classical collector keepsake box.',
-      specs: [
-        '<strong>Finish:</strong> Deep heritage rosewood lacquer with 24K gold-plated accents',
-        '<strong>Weight:</strong> 40.5g balanced ergonomic silhouette',
-        '<strong>Nib & Feed:</strong> 18K gold-plated precision point with royal sapphire ink flow',
-        '<strong>Box:</strong> Ivory-blush collector keepsake box with heritage artwork'
-      ],
+        'The INKDROP Viraasat Edition Premium Roller Pen is a writing instrument that beautifully blends India’s rich cultural heritage with modern craftsmanship. Inspired by India’s timeless artistic traditions, this exclusive edition features traditional artwork, sophisticated gift packaging, and German ink technology to deliver consistent, effortless writing with every stroke. Proudly made in India and accompanied by a matching bookmark and note card.',
       capGradient: 'linear-gradient(180deg, #6e3d26 0%, #2f170c 50%, #572e1b 100%)',
-      barrelGradient: 'linear-gradient(180deg, #754229 0%, #33190d 50%, #5e321d 100%)'
+      barrelGradient: 'linear-gradient(180deg, #754229 0%, #33190d 50%, #5e321d 100%)',
+      gallery: [
+        { local: 'assets/viraasat.jpg', driveId: '', label: 'Studio Packaging' },
+        { local: 'assets/gallery/viraasat-1.jpg', driveId: '1UvwPkwYv8DGqnkYfkIWDFJREVP8pFHXb', label: 'Viraasat View 1' },
+        { local: 'assets/gallery/viraasat-2.jpg', driveId: '1t8lLtSj406Rdv6eREzWUWnY0tdaOfgmn', label: 'Viraasat View 2' },
+        { local: 'assets/gallery/viraasat-3.jpg', driveId: '1vYNHCjjKY4pkYUgzpiWKZ02hKxy3BB5a', label: 'Viraasat View 3' },
+        { local: 'assets/gallery/viraasat-4.jpg', driveId: '13XOcnswPZ--bB9CdLNiDKYDsAc3mBT2f', label: 'Viraasat View 4' }
+      ]
     }
   };
 
   let activeProductId = 'prachin';
-  let selectedNib = 'MEDIUM (0.7MM)';
+  let currentSlide = 0;
   let cart = [];
+  let targetProgress = 0;
+  let currentProgress = 0;
+  let isAutoPlaying = false;
+  let autoTimer = null;
 
   // --------------------------------------------------------------------------
   // 2. DOM Elements
@@ -58,10 +69,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const collectionView = document.getElementById('collectionView');
   const productDetailView = document.getElementById('productDetailView');
   const brandHomeBtn = document.getElementById('brandHomeBtn');
+  const navHomeLink = document.getElementById('navHomeLink');
   const navCollectionLink = document.getElementById('navCollectionLink');
   const backToCollectionBtn = document.getElementById('backToCollectionBtn');
 
-  // Drawers
+  // Slider Elements
+  const heroSlidesTrack = document.getElementById('heroSlidesTrack');
+  const heroSlidesViewport = document.getElementById('heroSlidesViewport');
+  const sliderPrevBtn = document.getElementById('sliderPrevBtn');
+  const sliderNextBtn = document.getElementById('sliderNextBtn');
+  const sliderDots = document.querySelectorAll('.slider-dot');
+  const slideCounterLabel = document.getElementById('slideCounterLabel');
+  const heroPillar1Title = document.getElementById('heroPillar1Title');
+  const heroPillar1Text = document.getElementById('heroPillar1Text');
+
+  // Drawers & Search
   const menuDrawer = document.getElementById('menuDrawer');
   const menuBackdrop = document.getElementById('menuBackdrop');
   const menuOpenBtn = document.getElementById('menuOpenBtn');
@@ -77,41 +99,31 @@ document.addEventListener('DOMContentLoaded', () => {
   const cartItemsContainer = document.getElementById('cartItemsContainer');
   const cartEmptyState = document.getElementById('cartEmptyState');
   const cartFooter = document.getElementById('cartFooter');
-  const cartSubtotal = document.getElementById('cartSubtotal');
   const checkoutMockBtn = document.getElementById('checkoutMockBtn');
 
-  // Collection Filters & Sort
-  const mobileFilterToggle = document.getElementById('mobileFilterToggle');
-  const filterSidebar = document.getElementById('filterSidebar');
-  const clearFiltersBtn = document.getElementById('clearFiltersBtn');
-  const sortSelect = document.getElementById('sortSelect');
   const searchInput = document.getElementById('searchInput');
   const productsGrid = document.getElementById('productsGrid');
-  const productCountLabel = document.getElementById('productCountLabel');
-  const collectionBannerVideo = document.getElementById('collectionBannerVideo');
 
   // PDP Elements
+  const pdpFormBadge = document.getElementById('pdpFormBadge');
   const pdpTitle = document.getElementById('pdpTitle');
   const pdpSubtitle = document.getElementById('pdpSubtitle');
-  const pdpPrice = document.getElementById('pdpPrice');
+  const pdpHighlightChips = document.getElementById('pdpHighlightChips');
   const pdpDescription = document.getElementById('pdpDescription');
   const pdpMainImage = document.getElementById('pdpMainImage');
   const pdpEditionName = document.getElementById('pdpEditionName');
-  const pdpSpecList = document.getElementById('pdpSpecList');
-  const selectedNibLabel = document.getElementById('selectedNibLabel');
-  const giftSleeveToggle = document.getElementById('giftSleeveToggle');
+  const pdpIncludedText = document.getElementById('pdpIncludedText');
   const pdpAddToBagBtn = document.getElementById('pdpAddToBagBtn');
 
-  // Media Tabs & Video
+  // Media Tabs (Studio Packaging vs Edition Images)
   const tabPhotoBtn = document.getElementById('tabPhotoBtn');
-  const tabVideoBtn = document.getElementById('tabVideoBtn');
+  const tabImagesBtn = document.getElementById('tabImagesBtn');
   const pdpPhotoStage = document.getElementById('pdpPhotoStage');
-  const pdpVideoStage = document.getElementById('pdpVideoStage');
-  const pdpProductVideo = document.getElementById('pdpProductVideo');
-  const videoHelperBox = document.getElementById('videoHelperBox');
-  const localVideoInput = document.getElementById('localVideoInput');
+  const pdpImagesStage = document.getElementById('pdpImagesStage');
+  const pdpGalleryMainImage = document.getElementById('pdpGalleryMainImage');
+  const pdpGalleryThumbs = document.getElementById('pdpGalleryThumbs');
 
-  // Pinned Scroll-Unboxing Theatre Elements
+  // Theatre Showcase Elements
   const unboxTrack = document.getElementById('pdpUnboxingTrack');
   const theatreProductTitle = document.getElementById('theatreProductTitle');
   const theatreVideoModeBadge = document.getElementById('theatreVideoModeBadge');
@@ -119,6 +131,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const scrollScrubVideo = document.getElementById('scrollScrubVideo');
   const theatreInteractiveLayer = document.getElementById('theatreInteractiveLayer');
   const theatreAutoPlayBtn = document.getElementById('theatreAutoPlayBtn');
+  const theatreSoundBtn = document.getElementById('theatreSoundBtn');
+  const soundBtnLabel = document.getElementById('soundBtnLabel');
   const autoPlayIcon = document.getElementById('autoPlayIcon');
   const autoPlayLabel = document.getElementById('autoPlayLabel');
 
@@ -144,7 +158,61 @@ document.addEventListener('DOMContentLoaded', () => {
   const tPhaseBtns = document.querySelectorAll('.t-phase-btn');
 
   // --------------------------------------------------------------------------
-  // 3. Drawers (Menu & Bag)
+  // 3. Hero Slider (Slide Between the 2 Products)
+  // --------------------------------------------------------------------------
+  function goToSlide(index) {
+    currentSlide = (index + 2) % 2;
+    if (heroSlidesTrack) {
+      heroSlidesTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+    sliderDots.forEach((dot, idx) => dot.classList.toggle('active', idx === currentSlide));
+
+    if (slideCounterLabel) {
+      slideCounterLabel.textContent =
+        currentSlide === 0
+          ? '01 / 02 — Prachin Nakashi Edition (Click to view full details)'
+          : '02 / 02 — Viraasat Edition (Click to view full details)';
+    }
+
+    if (heroPillar1Title && heroPillar1Text) {
+      if (currentSlide === 0) {
+        heroPillar1Title.textContent = 'THE CRAFTSMANSHIP';
+        heroPillar1Text.textContent = 'Metal body inspired by traditional Indian Nakashi art';
+      } else {
+        heroPillar1Title.textContent = 'THE HERITAGE';
+        heroPillar1Text.textContent = 'Traditional motifs inspired by Indian classical art & heritage';
+      }
+    }
+  }
+
+  sliderPrevBtn?.addEventListener('click', () => goToSlide(currentSlide - 1));
+  sliderNextBtn?.addEventListener('click', () => goToSlide(currentSlide + 1));
+  sliderDots.forEach((dot) => {
+    dot.addEventListener('click', () => goToSlide(Number(dot.dataset.goto)));
+  });
+
+  // Mobile Touch Swipe on Hero Slider
+  let touchStartX = 0;
+  heroSlidesViewport?.addEventListener(
+    'touchstart',
+    (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    },
+    { passive: true }
+  );
+  heroSlidesViewport?.addEventListener(
+    'touchend',
+    (e) => {
+      const diff = touchStartX - e.changedTouches[0].screenX;
+      if (Math.abs(diff) > 45) {
+        goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+      }
+    },
+    { passive: true }
+  );
+
+  // --------------------------------------------------------------------------
+  // 4. Drawers & Search
   // --------------------------------------------------------------------------
   function toggleDrawer(drawer, backdrop, open) {
     if (!drawer || !backdrop) return;
@@ -171,199 +239,131 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // --------------------------------------------------------------------------
-  // 4. Collection Filters, Accordions & Sorting
-  // --------------------------------------------------------------------------
-  document.querySelectorAll('.filter-accordion-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const group = btn.closest('.filter-group');
-      group.classList.toggle('open');
-      const icon = btn.querySelector('.acc-icon');
-      if (icon) icon.textContent = group.classList.contains('open') ? '−' : '+';
-    });
-  });
-
-  mobileFilterToggle?.addEventListener('click', () => {
-    filterSidebar?.classList.toggle('mobile-open');
-  });
-
-  function applyCollectionFilters() {
-    if (!productsGrid) return;
-    const checkedEditions = Array.from(document.querySelectorAll('input[name="edition"]:checked')).map((el) => el.value);
-    const checkedFinishes = Array.from(document.querySelectorAll('input[name="finish"]:checked')).map((el) => el.value);
-    const query = (searchInput?.value || '').trim().toLowerCase();
-
-    const cards = Array.from(productsGrid.querySelectorAll('.collection-card'));
-    let visibleCount = 0;
-
-    cards.forEach((card) => {
-      const prodKey = card.dataset.product;
-      const finish = card.dataset.finish;
-      const text = card.textContent.toLowerCase();
-
-      const matchesEdition = checkedEditions.includes(prodKey);
-      const matchesFinish = checkedFinishes.includes(finish);
-      const matchesQuery = !query || text.includes(query);
-
-      const show = matchesEdition && matchesFinish && matchesQuery;
-      card.style.display = show ? 'flex' : 'none';
-      if (show) visibleCount += 1;
-    });
-
-    if (productCountLabel) {
-      productCountLabel.textContent = `${visibleCount} ${visibleCount === 1 ? 'Product' : 'Products'}`;
-    }
-  }
-
-  document.querySelectorAll('.filter-checkbox input').forEach((cb) => {
-    cb.addEventListener('change', applyCollectionFilters);
-  });
-
   searchInput?.addEventListener('input', () => {
+    const query = searchInput.value.trim().toLowerCase();
     if (productDetailView.style.display !== 'none') {
       showCollectionView(false);
     }
-    applyCollectionFilters();
+    productsGrid?.querySelectorAll('.collection-card').forEach((card) => {
+      const match = !query || card.textContent.toLowerCase().includes(query);
+      card.style.display = match ? 'flex' : 'none';
+    });
   });
-
-  clearFiltersBtn?.addEventListener('click', () => {
-    document.querySelectorAll('.filter-checkbox input:not([disabled])').forEach((cb) => {
-      cb.checked = true;
-    });
-    if (searchInput) searchInput.value = '';
-    applyCollectionFilters();
-  });
-
-  sortSelect?.addEventListener('change', () => {
-    const mode = sortSelect.value;
-    const cards = Array.from(productsGrid.querySelectorAll('.collection-card'));
-    cards.sort((a, b) => {
-      const pa = Number(a.dataset.price);
-      const pb = Number(b.dataset.price);
-      if (mode === 'price-asc') return pa - pb;
-      if (mode === 'price-desc') return pb - pa;
-      return a.dataset.product === 'prachin' ? -1 : 1;
-    });
-    cards.forEach((c) => productsGrid.appendChild(c));
-  });
-
-  // Hide collection banner <video> cleanly if prachin-nakashi.mp4 is not yet in assets/
-  if (collectionBannerVideo) {
-    collectionBannerVideo.addEventListener('error', () => {
-      collectionBannerVideo.style.display = 'none';
-    });
-    const sourceEl = collectionBannerVideo.querySelector('source');
-    sourceEl?.addEventListener('error', () => {
-      collectionBannerVideo.style.display = 'none';
-    });
-  }
 
   // --------------------------------------------------------------------------
-  // 5. View Routing (Collection <-> Product Detail + Scroll Unboxing)
+  // 5. View Routing (Home <-> Product Detail + Images Gallery + Showcase)
   // --------------------------------------------------------------------------
   let hasAvailableScrubVideo = false;
-  let customVideoBlobUrl = null;
 
-  function formatINR(num) {
-    return '₹' + Number(num).toLocaleString('en-IN');
-  }
+  function renderGallery(prod) {
+    if (!pdpGalleryMainImage || !pdpGalleryThumbs) return;
+    const items = prod.gallery || [{ local: prod.image, driveId: '', label: prod.title }];
 
-  function updateAddToBagLabel() {
-    const prod = PRODUCTS[activeProductId];
-    const extra = giftSleeveToggle?.checked ? 499 : 0;
-    if (pdpAddToBagBtn) {
-      pdpAddToBagBtn.textContent = `ADD TO BAG — ${formatINR(prod.price + extra)}`;
-    }
+    pdpGalleryMainImage.src = items[0].local;
+    pdpGalleryMainImage.alt = prod.title;
+    pdpGalleryThumbs.innerHTML = '';
+
+    items.forEach((item, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `gallery-thumb-btn${idx === 0 ? ' active' : ''}`;
+      btn.setAttribute('aria-label', item.label || `Image ${idx + 1}`);
+
+      const img = document.createElement('img');
+      img.src = item.local;
+      img.alt = item.label || prod.title;
+
+      let triedDrive = false;
+      img.addEventListener('error', () => {
+        if (!triedDrive && item.driveId) {
+          triedDrive = true;
+          img.src = `https://lh3.googleusercontent.com/d/${item.driveId}=w1600`;
+        } else {
+          btn.remove();
+        }
+      });
+
+      btn.addEventListener('click', () => {
+        pdpGalleryThumbs.querySelectorAll('.gallery-thumb-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        pdpGalleryMainImage.src = img.currentSrc || img.src;
+      });
+
+      btn.appendChild(img);
+      pdpGalleryThumbs.appendChild(btn);
+    });
   }
 
   function configureProductVideo(prod) {
     hasAvailableScrubVideo = false;
+    unboxTrack?.classList.remove('video-active-compact');
     if (theatreVideoModeBadge) theatreVideoModeBadge.style.display = 'none';
+    if (theatreSoundBtn) theatreSoundBtn.style.display = 'none';
     if (theatreVideoScrubLayer) theatreVideoScrubLayer.style.display = 'none';
     if (theatreInteractiveLayer) theatreInteractiveLayer.style.display = 'flex';
 
-    const targetVideoSrc = customVideoBlobUrl && prod.id === 'prachin' ? customVideoBlobUrl : prod.videoSrc;
-
-    if (!targetVideoSrc) {
-      if (pdpProductVideo) {
-        pdpProductVideo.removeAttribute('src');
-        pdpProductVideo.poster = prod.image;
+    if (!prod.videoSrc) {
+      if (scrollScrubVideo) {
+        scrollScrubVideo.pause();
+        scrollScrubVideo.removeAttribute('src');
       }
-      if (videoHelperBox) videoHelperBox.style.display = 'block';
       return;
     }
 
-    if (pdpProductVideo) {
-      pdpProductVideo.src = targetVideoSrc;
-      pdpProductVideo.poster = prod.image;
-    }
     if (scrollScrubVideo) {
-      scrollScrubVideo.src = targetVideoSrc;
+      scrollScrubVideo.src = prod.videoSrc;
       scrollScrubVideo.poster = prod.image;
+      scrollScrubVideo.loop = true;
+      scrollScrubVideo.muted = true;
       scrollScrubVideo.load();
     }
   }
 
-  // Detect if assets/prachin-nakashi.mp4 (or local blob) loads successfully
   scrollScrubVideo?.addEventListener('loadedmetadata', () => {
     if (scrollScrubVideo.duration && !Number.isNaN(scrollScrubVideo.duration)) {
       hasAvailableScrubVideo = true;
+      unboxTrack?.classList.add('video-active-compact');
       if (theatreVideoModeBadge) theatreVideoModeBadge.style.display = 'inline-flex';
+      if (theatreSoundBtn) theatreSoundBtn.style.display = 'inline-flex';
       if (theatreVideoScrubLayer) theatreVideoScrubLayer.style.display = 'block';
       if (theatreInteractiveLayer) theatreInteractiveLayer.style.display = 'none';
+      scrollScrubVideo.play().catch(() => {});
+      isAutoPlaying = true;
+      updateAutoPlayUI();
     }
   });
 
-  pdpProductVideo?.addEventListener('loadeddata', () => {
-    if (videoHelperBox) videoHelperBox.style.display = 'none';
+  theatreSoundBtn?.addEventListener('click', () => {
+    if (!scrollScrubVideo) return;
+    scrollScrubVideo.muted = !scrollScrubVideo.muted;
+    if (soundBtnLabel) soundBtnLabel.textContent = scrollScrubVideo.muted ? 'Unmute' : 'Mute';
   });
 
-  pdpProductVideo?.addEventListener('error', () => {
-    if (videoHelperBox) videoHelperBox.style.display = 'block';
-  });
-
-  // Let user test their >20MB local MP4 video file directly in browser!
-  localVideoInput?.addEventListener('change', (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    if (customVideoBlobUrl) URL.revokeObjectURL(customVideoBlobUrl);
-    customVideoBlobUrl = URL.createObjectURL(file);
-
-    if (pdpProductVideo) {
-      pdpProductVideo.src = customVideoBlobUrl;
-      pdpProductVideo.play().catch(() => {});
-    }
-    if (scrollScrubVideo) {
-      scrollScrubVideo.src = customVideoBlobUrl;
-      scrollScrubVideo.load();
-    }
-    if (videoHelperBox) videoHelperBox.style.display = 'none';
-  });
-
-  function openProductPage(productId, scrollToTheatre = false) {
+  function openProductPage(productId) {
     const prod = PRODUCTS[productId] || PRODUCTS.prachin;
     activeProductId = prod.id;
 
-    // Populate PDP content
+    if (pdpFormBadge) pdpFormBadge.textContent = 'ROLLER BALL PEN • 0.7MM GERMAN REFILL';
     if (pdpTitle) pdpTitle.textContent = prod.title;
     if (pdpSubtitle) pdpSubtitle.textContent = prod.subtitle;
-    if (pdpPrice) pdpPrice.textContent = formatINR(prod.price);
     if (pdpDescription) pdpDescription.textContent = prod.description;
     if (pdpMainImage) {
       pdpMainImage.src = prod.image;
       pdpMainImage.alt = prod.title;
     }
     if (pdpEditionName) pdpEditionName.textContent = prod.id === 'prachin' ? 'PRACHIN NAKASHI' : 'VIRAASAT EDITION';
-    if (pdpSpecList) {
-      pdpSpecList.innerHTML = prod.specs.map((item) => `<li>${item}</li>`).join('');
+    if (pdpIncludedText) pdpIncludedText.textContent = prod.included;
+    if (pdpHighlightChips) {
+      pdpHighlightChips.innerHTML = prod.highlights.map((h) => `<span>${h}</span>`).join('');
     }
 
-    // Update edition swatches
     document.querySelectorAll('.edition-swatch').forEach((sw) => {
       sw.classList.toggle('active', sw.dataset.switchPdp === prod.id);
     });
 
-    // Update Scroll-Unboxing Theatre assets & finishes
+    renderGallery(prod);
+
+    // Showcase updates
     if (theatreProductTitle) theatreProductTitle.textContent = prod.title;
     if (packageCoverImage) packageCoverImage.src = prod.image;
     if (trayMottoText) trayMottoText.textContent = prod.motto;
@@ -371,22 +371,22 @@ document.addEventListener('DOMContentLoaded', () => {
     if (theatreBarrelBody) theatreBarrelBody.style.background = prod.barrelGradient;
 
     configureProductVideo(prod);
-    updateAddToBagLabel();
 
-    // Switch active view
     collectionView.style.display = 'none';
     productDetailView.style.display = 'block';
     productDetailView.setAttribute('aria-hidden', 'false');
     toggleDrawer(menuDrawer, menuBackdrop, false);
 
-    // Default back to photo tab unless switching video
-    setMediaTab('photo');
+    // Continuous showcase playback without scrolling
+    targetProgress = 0;
+    currentProgress = 0;
+    isAutoPlaying = true;
+    updateAutoPlayUI();
+    clearTimeout(autoTimer);
+    stepAutoPlay();
 
-    if (scrollToTheatre && unboxTrack) {
-      unboxTrack.scrollIntoView({ behavior: 'smooth' });
-    } else {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
+    setMediaTab('photo');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function showCollectionView(scrollTop = true) {
@@ -398,7 +398,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  // Click triggers for opening a product
   document.querySelectorAll('[data-open-product]').forEach((el) => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
@@ -407,9 +406,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   document.querySelectorAll('[data-switch-pdp]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      openProductPage(btn.dataset.switchPdp);
-    });
+    btn.addEventListener('click', () => openProductPage(btn.dataset.switchPdp));
   });
 
   backToCollectionBtn?.addEventListener('click', () => showCollectionView(true));
@@ -417,50 +414,30 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     showCollectionView(true);
   });
-  navCollectionLink?.addEventListener('click', () => {
-    if (productDetailView.style.display !== 'none') {
-      showCollectionView(false);
-    }
+  [navHomeLink, navCollectionLink].forEach((link) => {
+    link?.addEventListener('click', () => {
+      if (productDetailView.style.display !== 'none') {
+        showCollectionView(false);
+      }
+    });
   });
 
-  // Media Tabs (Studio Photo vs Video Showcase)
   function setMediaTab(tab) {
-    if (tab === 'video') {
+    if (tab === 'images') {
       tabPhotoBtn?.classList.remove('active');
-      tabVideoBtn?.classList.add('active');
+      tabImagesBtn?.classList.add('active');
       if (pdpPhotoStage) pdpPhotoStage.style.display = 'none';
-      if (pdpVideoStage) pdpVideoStage.style.display = 'flex';
+      if (pdpImagesStage) pdpImagesStage.style.display = 'flex';
     } else {
-      tabVideoBtn?.classList.remove('active');
+      tabImagesBtn?.classList.remove('active');
       tabPhotoBtn?.classList.add('active');
-      if (pdpVideoStage) pdpVideoStage.style.display = 'none';
+      if (pdpImagesStage) pdpImagesStage.style.display = 'none';
       if (pdpPhotoStage) pdpPhotoStage.style.display = 'block';
     }
   }
 
   tabPhotoBtn?.addEventListener('click', () => setMediaTab('photo'));
-  tabVideoBtn?.addEventListener('click', () => setMediaTab('video'));
-
-  // Nib selection & PDP Accordions
-  document.querySelectorAll('.nib-chip').forEach((chip) => {
-    chip.addEventListener('click', () => {
-      document.querySelectorAll('.nib-chip').forEach((c) => c.classList.remove('active'));
-      chip.classList.add('active');
-      selectedNib = chip.dataset.nib;
-      if (selectedNibLabel) selectedNibLabel.textContent = selectedNib;
-    });
-  });
-
-  giftSleeveToggle?.addEventListener('change', updateAddToBagLabel);
-
-  document.querySelectorAll('.pdp-acc-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.pdp-acc-item');
-      item.classList.toggle('open');
-      const sym = btn.querySelector('.acc-symbol');
-      if (sym) sym.textContent = item.classList.contains('open') ? '−' : '+';
-    });
-  });
+  tabImagesBtn?.addEventListener('click', () => setMediaTab('images'));
 
   // --------------------------------------------------------------------------
   // 6. Shopping Bag State
@@ -469,7 +446,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
     if (cartCount) cartCount.textContent = totalCount;
     if (drawerBagCount) drawerBagCount.textContent = totalCount;
-
     if (!cartItemsContainer) return;
 
     if (cart.length === 0) {
@@ -483,38 +459,32 @@ document.addEventListener('DOMContentLoaded', () => {
     if (cartEmptyState) cartEmptyState.style.display = 'none';
     if (cartFooter) cartFooter.style.display = 'block';
 
-    let subtotal = 0;
     cartItemsContainer.innerHTML = cart
-      .map((item, idx) => {
-        subtotal += item.unitPrice * item.qty;
-        return `
+      .map(
+        (item, idx) => `
           <div class="cart-item">
             <img src="${item.image}" alt="${item.title}">
             <div class="cart-item-details">
               <h4>${item.title}</h4>
-              <p class="cart-item-meta">${item.nib}${item.giftWrap ? ' + Wax Seal Sleeve' : ''}</p>
+              <p class="cart-item-meta">0.7mm Blue Ink • ${item.included}</p>
               <div class="cart-item-controls">
                 <div class="qty-box">
                   <button type="button" data-qty-delta="-1" data-idx="${idx}">−</button>
                   <span>${item.qty}</span>
                   <button type="button" data-qty-delta="1" data-idx="${idx}">+</button>
                 </div>
-                <strong>${formatINR(item.unitPrice * item.qty)}</strong>
                 <button type="button" class="remove-item-btn" data-remove-idx="${idx}">Remove</button>
               </div>
             </div>
           </div>
-        `;
-      })
+        `
+      )
       .join('');
-
-    if (cartSubtotal) cartSubtotal.textContent = formatINR(subtotal);
 
     cartItemsContainer.querySelectorAll('[data-qty-delta]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const idx = Number(btn.dataset.idx);
-        const delta = Number(btn.dataset.qtyDelta);
-        cart[idx].qty += delta;
+        cart[idx].qty += Number(btn.dataset.qtyDelta);
         if (cart[idx].qty <= 0) cart.splice(idx, 1);
         renderCart();
       });
@@ -530,10 +500,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   pdpAddToBagBtn?.addEventListener('click', () => {
     const prod = PRODUCTS[activeProductId];
-    const giftWrap = Boolean(giftSleeveToggle?.checked);
-    const unitPrice = prod.price + (giftWrap ? 499 : 0);
-
-    const existing = cart.find((item) => item.id === prod.id && item.nib === selectedNib && item.giftWrap === giftWrap);
+    const existing = cart.find((item) => item.id === prod.id);
     if (existing) {
       existing.qty += 1;
     } else {
@@ -541,28 +508,21 @@ document.addEventListener('DOMContentLoaded', () => {
         id: prod.id,
         title: prod.title,
         image: prod.image,
-        nib: selectedNib,
-        giftWrap,
-        unitPrice,
+        included: prod.included,
         qty: 1
       });
     }
-
     renderCart();
     toggleDrawer(cartDrawer, cartBackdrop, true);
   });
 
   checkoutMockBtn?.addEventListener('click', () => {
-    alert('Thank you! This layout prototype reserves your InkDrop collector allocation.');
+    alert('Thank you! Contact Manu InkDrop at +91 89625 61766 (Indore) to confirm your order.');
   });
 
   // --------------------------------------------------------------------------
-  // 7. Pinned Static Scroll-to-Unbox & Video Scrubbing Engine
+  // 7. Continuous Showcase & Video Playback Engine
   // --------------------------------------------------------------------------
-  let targetProgress = 0;
-  let currentProgress = 0;
-  let isAutoPlaying = false;
-
   function getTrackScrollProgress() {
     if (!unboxTrack || productDetailView.style.display === 'none') return 0;
     const rect = unboxTrack.getBoundingClientRect();
@@ -576,55 +536,52 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function updateAutoPlayUI() {
-    if (autoPlayIcon) autoPlayIcon.textContent = isAutoPlaying ? '⏸' : '▶';
-    if (autoPlayLabel) autoPlayLabel.textContent = isAutoPlaying ? 'Pause' : 'Auto Unbox';
+    if (autoPlayIcon) autoPlayIcon.textContent = isAutoPlaying ? '❚❚' : '▶';
+    if (autoPlayLabel) autoPlayLabel.textContent = isAutoPlaying ? 'Pause' : 'Play Showcase';
   }
 
   function renderTheatreFrame(p) {
+    if (hasAvailableScrubVideo && scrollScrubVideo && scrollScrubVideo.duration) {
+      p = Math.max(0, Math.min(1, scrollScrubVideo.currentTime / scrollScrubVideo.duration));
+    }
+
     const pct = Math.round(p * 100);
     if (theatreScrubberFill) theatreScrubberFill.style.width = `${pct}%`;
 
-    // Active phase determination
     let phaseIdx = 0;
     if (p >= 0.8) phaseIdx = 4;
     else if (p >= 0.58) phaseIdx = 3;
     else if (p >= 0.38) phaseIdx = 2;
     else if (p >= 0.16) phaseIdx = 1;
 
-    tPhaseBtns.forEach((btn, idx) => {
-      btn.classList.toggle('active', idx === phaseIdx);
-    });
+    tPhaseBtns.forEach((btn, idx) => btn.classList.toggle('active', idx === phaseIdx));
 
-    const captions = [
-      '01 • Keepsake Box Sealed — Scroll down to unbox',
-      '02 • Unveiling Heritage Packaging & Tray',
-      '03 • Pen Emerges & Showcases Balance',
-      '04 • Deconstructed Precision Engineering',
-      '05 • Ready for Effortless Calligraphy'
-    ];
+    const captions = hasAvailableScrubVideo
+      ? [
+          '01 • Showcase Video — Playing Automatically',
+          '02 • Sculpted Heritage Box & Craft Detail',
+          '03 • Metal Body & Trim In Motion',
+          '04 • 0.7mm German Roller Point',
+          '05 • Smooth Blue Liquid Ink'
+        ]
+      : [
+          '01 • Gift Box — Includes Roller Pen, Bookmark & Note Card',
+          '02 • Unveiling Heritage Packaging',
+          '03 • 32g Round Metal Roller Ball Pen',
+          '04 • 0.7mm German Roller Refill & Blue Ink',
+          '05 • Smooth Writing With Minimal Pressure'
+        ];
     if (theatrePhaseCaption) theatrePhaseCaption.textContent = captions[phaseIdx];
 
-    // If real MP4 video is loaded (assets/prachin-nakashi.mp4 or local preview), scrub it directly!
     if (hasAvailableScrubVideo && scrollScrubVideo && scrollScrubVideo.duration) {
-      const targetTime = p * scrollScrubVideo.duration;
-      if (Math.abs(scrollScrubVideo.currentTime - targetTime) > 0.04) {
-        scrollScrubVideo.currentTime = targetTime;
-      }
       return;
     }
 
-    // Mode B: Interactive Light-Theme Packaging + Pen Anatomy Showcase
-    // 1. Front cover swings open (0 -> 0.30)
     const coverNorm = Math.min(1, p / 0.28);
     const coverEase = 1 - Math.pow(1 - coverNorm, 3);
-    if (packageFrontCover) {
-      packageFrontCover.style.transform = `rotateY(${-coverEase * 125}deg)`;
-    }
-    if (packageSealRibbon) {
-      packageSealRibbon.style.opacity = String(Math.max(0, 1 - coverNorm * 3));
-    }
+    if (packageFrontCover) packageFrontCover.style.transform = `rotateY(${-coverEase * 125}deg)`;
+    if (packageSealRibbon) packageSealRibbon.style.opacity = String(Math.max(0, 1 - coverNorm * 3));
 
-    // Box frame recedes gently after pen emerges
     const boxFade = p < 0.35 ? 1 : Math.max(0.18, 1 - (p - 0.35) * 1.4);
     const boxScale = p < 0.35 ? 1 : Math.max(0.75, 1 - (p - 0.35) * 0.35);
     if (unboxPackageFrame) {
@@ -632,7 +589,6 @@ document.addEventListener('DOMContentLoaded', () => {
       unboxPackageFrame.style.transform = `scale(${boxScale}) translateY(${p > 0.35 ? (p - 0.35) * 90 : 0}px)`;
     }
 
-    // 2. Pen emerges from box and rotates horizontal into showcase (0.18 -> 0.52)
     let penOpacity = 0;
     let penScale = 0.65;
     let penY = 30;
@@ -647,7 +603,6 @@ document.addEventListener('DOMContentLoaded', () => {
       penRotZ = -90 + emergeEase * 90;
     }
 
-    // 3. Exploded Anatomy Separation (0.52 -> 0.80)
     let crownX = 0;
     let capX = 0;
     let nibX = 0;
@@ -674,7 +629,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     theatreCallouts?.classList.toggle('visible', showCallouts);
 
-    // 4. Phase 5: Writing angle + Parchment flourish (0.80 -> 1.0)
     if (p >= 0.8) {
       const writeNorm = (p - 0.8) / 0.2;
       penRotZ = -writeNorm * 24;
@@ -692,7 +646,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function animateLoop() {
     if (productDetailView.style.display !== 'none') {
-      if (!isAutoPlaying) {
+      if (!isAutoPlaying && !hasAvailableScrubVideo) {
         targetProgress = getTrackScrollProgress();
       }
       currentProgress = lerp(currentProgress, targetProgress, 0.14);
@@ -702,27 +656,22 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   requestAnimationFrame(animateLoop);
 
-  // Jump to phase buttons
   tPhaseBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      isAutoPlaying = false;
-      updateAutoPlayUI();
       const idx = Number(btn.dataset.tphase);
       const phaseProgress = [0.05, 0.26, 0.46, 0.66, 0.9][idx] || 0;
-      const trackTop = unboxTrack.offsetTop;
-      const scrollable = unboxTrack.offsetHeight - window.innerHeight;
-      window.scrollTo({
-        top: trackTop + phaseProgress * scrollable,
-        behavior: 'smooth'
-      });
+      if (hasAvailableScrubVideo && scrollScrubVideo && scrollScrubVideo.duration) {
+        scrollScrubVideo.currentTime = phaseProgress * scrollScrubVideo.duration;
+        return;
+      }
+      targetProgress = phaseProgress;
+      currentProgress = phaseProgress;
     });
   });
 
-  // Auto Play Tour
-  let autoTimer = null;
   function stepAutoPlay() {
-    if (!isAutoPlaying) return;
-    targetProgress += 0.004;
+    if (!isAutoPlaying || hasAvailableScrubVideo) return;
+    targetProgress += 0.0035;
     if (targetProgress > 1) targetProgress = 0;
     autoTimer = setTimeout(stepAutoPlay, 24);
   }
@@ -731,11 +680,18 @@ document.addEventListener('DOMContentLoaded', () => {
     isAutoPlaying = !isAutoPlaying;
     updateAutoPlayUI();
     clearTimeout(autoTimer);
+
+    if (hasAvailableScrubVideo && scrollScrubVideo) {
+      if (isAutoPlaying) scrollScrubVideo.play().catch(() => {});
+      else scrollScrubVideo.pause();
+      return;
+    }
+
     if (isAutoPlaying) stepAutoPlay();
   });
 
   // --------------------------------------------------------------------------
-  // 8. Subtle Gold & Sapphire Dust Canvas (Light Theme)
+  // 8. Subtle Gold & Sapphire Dust Canvas
   // --------------------------------------------------------------------------
   const dustCanvas = document.getElementById('lightDustCanvas');
   if (dustCanvas) {
@@ -749,7 +705,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', resizeDust);
     resizeDust();
 
-    for (let i = 0; i < 32; i++) {
+    for (let i = 0; i < 30; i++) {
       dots.push({
         x: Math.random() * 1200,
         y: Math.random() * 800,
@@ -772,7 +728,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
           ctx.beginPath();
           ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-          ctx.fillStyle = d.gold ? 'rgba(184, 140, 40, 0.28)' : 'rgba(23, 66, 125, 0.22)';
+          ctx.fillStyle = d.gold ? 'rgba(181, 137, 39, 0.26)' : 'rgba(23, 66, 125, 0.2)';
           ctx.fill();
         });
       }
@@ -789,7 +745,7 @@ document.addEventListener('DOMContentLoaded', () => {
   newsletterForm?.addEventListener('submit', (e) => {
     e.preventDefault();
     if (newsletterMessage) {
-      newsletterMessage.textContent = 'Thank you for joining the InkDrop Private Archive.';
+      newsletterMessage.textContent = 'Thank you for registering! For direct inquiries contact Manu InkDrop at +91 89625 61766.';
       newsletterMessage.style.color = '#17427d';
     }
     newsletterForm.reset();
@@ -799,7 +755,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  // Initial render
-  applyCollectionFilters();
+  // Initial state
+  goToSlide(0);
   renderCart();
 });
