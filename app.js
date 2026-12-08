@@ -22,14 +22,14 @@ document.addEventListener('DOMContentLoaded', () => {
       capGradient: 'linear-gradient(180deg, #9f673b 0%, #3d2111 45%, #7d4a26 100%)',
       barrelGradient: 'linear-gradient(180deg, #a86f42 0%, #3d2111 48%, #83502b 100%)',
       gallery: [
-        { local: 'assets/prachin-nakashi.jpg', driveId: '', label: 'Studio Packaging' },
-        { local: 'assets/gallery/nakashi-1.jpg', driveId: '1-9HiIly5j91fq3nvp6fyhUDWB01vcJ_h', label: 'Nakashi View 1' },
-        { local: 'assets/gallery/nakashi-2.jpg', driveId: '15bw1n9wbRWg4O-nRC7mu2u2QcQvxGMkv', label: 'Nakashi View 2' },
-        { local: 'assets/gallery/nakashi-3.jpg', driveId: '1g9BefeV5CcDrVYkWvNzWDl0qPl4dPZHN', label: 'Nakashi View 3' },
-        { local: 'assets/gallery/nakashi-4.jpg', driveId: '1F8l1Y_6LCtjRSuDDvWrBWxm6YXuvGNju', label: 'Nakashi View 4' },
-        { local: 'assets/gallery/nakashi-5.jpg', driveId: '1W8pAE6JxYnWBtkt1HFz372lMWgTI1x3b', label: 'Nakashi View 5' },
-        { local: 'assets/gallery/nakashi-6.jpg', driveId: '1REgHnq7Gafizaz1d9EQEL70C70OWaF_u', label: 'Nakashi View 6' },
-        { local: 'assets/gallery/nakashi-7.jpg', driveId: '1Xpoe--ZoPqT5Wh93kjfTyTOarMMGgKVR', label: 'Nakashi View 7' }
+        { local: 'assets/prachin-nakashi.jpg', label: 'Studio Packaging' },
+        { local: 'assets/gallery/nakashi-1.jpg', label: 'Nakashi View 1' },
+        { local: 'assets/gallery/nakashi-2.jpg', label: 'Nakashi View 2' },
+        { local: 'assets/gallery/nakashi-3.jpg', label: 'Nakashi View 3' },
+        { local: 'assets/gallery/nakashi-4.jpg', label: 'Nakashi View 4' },
+        { local: 'assets/gallery/nakashi-5.jpg', label: 'Nakashi View 5' },
+        { local: 'assets/gallery/nakashi-6.jpg', label: 'Nakashi View 6' },
+        { local: 'assets/gallery/nakashi-7.jpg', label: 'Nakashi View 7' }
       ]
     },
     viraasat: {
@@ -46,11 +46,11 @@ document.addEventListener('DOMContentLoaded', () => {
       capGradient: 'linear-gradient(180deg, #6e3d26 0%, #2f170c 50%, #572e1b 100%)',
       barrelGradient: 'linear-gradient(180deg, #754229 0%, #33190d 50%, #5e321d 100%)',
       gallery: [
-        { local: 'assets/viraasat.jpg', driveId: '', label: 'Studio Packaging' },
-        { local: 'assets/gallery/viraasat-1.jpg', driveId: '1UvwPkwYv8DGqnkYfkIWDFJREVP8pFHXb', label: 'Viraasat View 1' },
-        { local: 'assets/gallery/viraasat-2.jpg', driveId: '1t8lLtSj406Rdv6eREzWUWnY0tdaOfgmn', label: 'Viraasat View 2' },
-        { local: 'assets/gallery/viraasat-3.jpg', driveId: '1vYNHCjjKY4pkYUgzpiWKZ02hKxy3BB5a', label: 'Viraasat View 3' },
-        { local: 'assets/gallery/viraasat-4.jpg', driveId: '13XOcnswPZ--bB9CdLNiDKYDsAc3mBT2f', label: 'Viraasat View 4' }
+        { local: 'assets/viraasat.jpg', label: 'Studio Packaging' },
+        { local: 'assets/gallery/viraasat-1.jpg', label: 'Viraasat View 1' },
+        { local: 'assets/gallery/viraasat-2.jpg', label: 'Viraasat View 2' },
+        { local: 'assets/gallery/viraasat-3.jpg', label: 'Viraasat View 3' },
+        { local: 'assets/gallery/viraasat-4.jpg', label: 'Viraasat View 4' }
       ]
     }
   };
@@ -257,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderGallery(prod) {
     if (!pdpGalleryMainImage || !pdpGalleryThumbs) return;
-    const items = prod.gallery || [{ local: prod.image, driveId: '', label: prod.title }];
+    const items = prod.gallery || [{ local: prod.image, label: prod.title }];
 
     pdpGalleryMainImage.src = items[0].local;
     pdpGalleryMainImage.alt = prod.title;
@@ -273,14 +273,8 @@ document.addEventListener('DOMContentLoaded', () => {
       img.src = item.local;
       img.alt = item.label || prod.title;
 
-      let triedDrive = false;
       img.addEventListener('error', () => {
-        if (!triedDrive && item.driveId) {
-          triedDrive = true;
-          img.src = `https://lh3.googleusercontent.com/d/${item.driveId}=w1600`;
-        } else {
-          btn.remove();
-        }
+        btn.remove();
       });
 
       btn.addEventListener('click', () => {
