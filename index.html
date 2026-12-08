@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>InkDrop | Heritage Pen Collection &bull; Prachin Nakashi &amp; Viraasat</title>
+  <title>InkDrop | Heritage Roller Ball Pens &bull; Prachin Nakashi &amp; Viraasat</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -11,59 +11,41 @@
 </head>
 <body>
 
-  <!-- Top Scrolling Marquee Announcement Bar (NOOE-inspired Light Stone) -->
-  <aside class="announcement-bar" aria-label="Announcements">
-    <div class="marquee-track">
-      <div class="marquee-content">
-        <span>Free Pan-India Shipping</span>
-        <span class="dot">&bull;</span>
-        <span>Dispatched within 24&ndash;48 Business Hours</span>
-        <span class="dot">&bull;</span>
-        <span>Lifetime Guild Craft Guarantee</span>
-        <span class="dot">&bull;</span>
-        <span>Complimentary Heritage Gift Packaging</span>
-        <span class="dot">&bull;</span>
-        <span>Free Pan-India Shipping</span>
-        <span class="dot">&bull;</span>
-        <span>Dispatched within 24&ndash;48 Business Hours</span>
-        <span class="dot">&bull;</span>
-        <span>Lifetime Guild Craft Guarantee</span>
-        <span class="dot">&bull;</span>
-        <span>Complimentary Heritage Gift Packaging</span>
-        <span class="dot">&bull;</span>
-      </div>
-    </div>
-  </aside>
+  <!-- Thin Royal Navy & Gold Accent Rule (Matches Mockup Top Trim) -->
+  <div class="top-royal-accent" aria-hidden="true"></div>
 
-  <!-- Minimalist Sticky Header -->
+  <!-- Minimalist Sticky Header (Left Logo, Centered Links, Right Actions) -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <div class="header-left">
         <button class="icon-btn hamburger-btn" id="menuOpenBtn" aria-label="Open menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
-        <nav class="desktop-nav" aria-label="Primary">
-          <a href="#collection" class="nav-link" id="navCollectionLink">Pen Collection</a>
-          <a href="#craftsmanship" class="nav-link">Heritage Craft</a>
-          <a href="#newsletter" class="nav-link">Concierge</a>
-        </nav>
+
+        <a href="#" class="brand-identity" id="brandHomeBtn">
+          <img src="assets/logo.jpg" alt="InkDrop Logo" class="brand-crest">
+          <div class="brand-wordmark">
+            <span class="brand-name">INKDROP</span>
+            <span class="brand-sub">HERITAGE WRITING</span>
+          </div>
+        </a>
       </div>
 
-      <a href="#" class="brand-center" id="brandHomeBtn">
-        <img src="assets/logo.jpg" alt="InkDrop Logo" class="brand-crest">
-        <div class="brand-wordmark">
-          <span class="brand-name">InkDrop</span>
-          <span class="brand-sub">HERITAGE WRITING</span>
-        </div>
-      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#heroSliderSection" class="nav-link" id="navHomeLink">Collections</a>
+        <a href="#collection" class="nav-link" id="navCollectionLink">The Two Editions</a>
+        <a href="#craftsmanship" class="nav-link">The Craft</a>
+        <a href="#our-story" class="nav-link">Our Story</a>
+        <a href="#newsletter" class="nav-link">Contact</a>
+      </nav>
 
       <div class="header-right">
         <div class="search-pill">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
@@ -71,11 +53,12 @@
         </div>
 
         <button class="icon-btn cart-trigger" id="cartOpenBtn" aria-label="Open shopping bag">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <path d="M16 10a4 4 0 0 1-8 0"></path>
           </svg>
+          <span class="cart-label-text">BAG</span>
           <span class="cart-badge" id="cartCount">0</span>
         </button>
       </div>
@@ -88,7 +71,7 @@
     <div class="drawer-header">
       <div class="drawer-brand">
         <img src="assets/logo.jpg" alt="InkDrop" class="drawer-logo">
-        <span>INKDROP ARCHIVE</span>
+        <span>INKDROP COLLECTION</span>
       </div>
       <button class="icon-btn" id="menuCloseBtn" aria-label="Close menu">&times;</button>
     </div>
@@ -98,8 +81,8 @@
         <button class="drawer-thumb-link" data-open-product="prachin">
           <img src="assets/prachin-nakashi.jpg" alt="Prachin Nakashi Edition">
           <div class="drawer-thumb-meta">
-            <strong>PRACHIN NAKASHI</strong>
-            <span>Antique Filigree Edition</span>
+            <strong>PRACHIN NAKASHI EDITION</strong>
+            <span>0.7mm German Roller Ball Pen</span>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -107,7 +90,7 @@
           <img src="assets/viraasat.jpg" alt="Viraasat Edition">
           <div class="drawer-thumb-meta">
             <strong>VIRAASAT EDITION</strong>
-            <span>Eternal Heritage Edition</span>
+            <span>0.7mm German Roller Ball Pen</span>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -115,9 +98,11 @@
 
       <p class="drawer-section-label">EXPLORE</p>
       <ul class="drawer-nav-list">
-        <li><a href="#collection" class="drawer-nav-link">Pens Collection</a></li>
-        <li><a href="#craftsmanship" class="drawer-nav-link">Our Heritage Craft</a></li>
-        <li><a href="#newsletter" class="drawer-nav-link">Private Concierge</a></li>
+        <li><a href="#heroSliderSection" class="drawer-nav-link">Home Showcase</a></li>
+        <li><a href="#collection" class="drawer-nav-link">The Two Editions</a></li>
+        <li><a href="#craftsmanship" class="drawer-nav-link">The Craft</a></li>
+        <li><a href="#our-story" class="drawer-nav-link">Our Story</a></li>
+        <li><a href="#newsletter" class="drawer-nav-link">Contact</a></li>
       </ul>
     </div>
   </aside>
@@ -137,275 +122,246 @@
     </div>
     <div class="cart-drawer-footer" id="cartFooter" style="display: none;">
       <div class="cart-subtotal-row">
-        <span>Subtotal (MRP incl. taxes)</span>
+        <span>Subtotal (Inclusive of all taxes)</span>
         <strong id="cartSubtotal">&#8377;0</strong>
       </div>
-      <p class="cart-shipping-note">Complimentary insured Pan-India delivery included.</p>
-      <button class="btn-primary-ink full-width" id="checkoutMockBtn">PROCEED TO ALLOCATION</button>
+      <p class="cart-shipping-note">Includes 1 Roller Pen, 1 Bookmark &amp; 1 Note Card in gift box.</p>
+      <button class="btn-primary-ink full-width" id="checkoutMockBtn">PROCEED TO ORDER</button>
     </div>
   </aside>
 
   <!-- ========================================================================
-       VIEW 1: COLLECTION LANDING PAGE (Default View)
+       VIEW 1: HOME & COLLECTION LANDING PAGE
        ======================================================================== -->
   <main id="collectionView">
 
-    <!-- 50/50 Light Editorial Split Hero Banner (Inspired by NOOE Split Hero) -->
-    <section class="split-hero">
-      <div class="hero-left-panel">
-        <div class="hero-left-inner">
-          <span class="hero-eyebrow">INKDROP &bull; INDIA'S ETERNAL HERITAGE</span>
-          <h1 class="hero-title">Pens Collection</h1>
-          <p class="hero-subtitle">
-            Sculpted from solid brass and heirloom lacquer with precision nib architecture—where Indian temple artistry writes timeless tales.
-          </p>
+    <!-- HERO PRODUCT CAROUSEL / SLIDER (Matches Client Mockup) -->
+    <section class="hero-slider-wrapper" id="heroSliderSection">
+      <div class="hero-slider-frame">
+        <!-- Subtle Corner Heritage Filigree Flourishes -->
+        <div class="corner-flourish top-left" aria-hidden="true"></div>
+        <div class="corner-flourish bottom-left" aria-hidden="true"></div>
 
-          <div class="hero-cta-row">
-            <button class="btn-primary-ink" data-open-product="prachin">
-              Unbox Prachin Nakashi
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
+        <!-- Left/Right Slider Controls -->
+        <button class="slider-arrow slider-prev" id="sliderPrevBtn" aria-label="Previous edition">&#8249;</button>
+        <button class="slider-arrow slider-next" id="sliderNextBtn" aria-label="Next edition">&#8250;</button>
+
+        <!-- Slides Track -->
+        <div class="hero-slides-viewport" id="heroSlidesViewport">
+          <div class="hero-slides-track" id="heroSlidesTrack">
+
+            <!-- SLIDE 1: PRACHIN NAKASHI EDITION -->
+            <article class="hero-slide" data-slide="0">
+              <div class="slide-left-panel">
+                <span class="slide-eyebrow">THE ART OF TIMELESS WRITING</span>
+                <h1 class="slide-title">PRACHIN<br>NAKASHI EDITION</h1>
+                <p class="slide-subtitle">Traditional Indian Nakashi Craft &bull; Precision German Roller Refill</p>
+                <p class="slide-copy">
+                  Inspired by ancient Indian art forms, the Prachin Nakashi Edition blends traditional metal craftsmanship with a 0.7mm super fine German roller refill for smooth, skip-free blue ink flow.
+                </p>
+
+                <div class="slide-actions-row">
+                  <button class="btn-pill-dark" data-open-product="prachin">EXPLORE THE EDITION</button>
+                  <a href="#craftsmanship" class="btn-pill-outline">DISCOVER THE CRAFT</a>
+                </div>
+              </div>
+
+              <div class="slide-right-panel" data-open-product="prachin" role="button" tabindex="0" aria-label="Open Prachin Nakashi Edition Details">
+                <img src="assets/prachin-nakashi.jpg" alt="InkDrop Prachin Nakashi Edition Roller Ball Pen">
+                <span class="slide-click-hint">Click to View Details &amp; Showcase &rarr;</span>
+              </div>
+            </article>
+
+            <!-- SLIDE 2: VIRAASAT EDITION -->
+            <article class="hero-slide" data-slide="1">
+              <div class="slide-left-panel">
+                <span class="slide-eyebrow">THE ART OF TIMELESS WRITING</span>
+                <h2 class="slide-title">VIRAASAT<br>EDITION</h2>
+                <p class="slide-subtitle">A Tribute to India&rsquo;s Eternal Heritage</p>
+                <p class="slide-copy">
+                  Where tradition writes timeless tales. Combining traditional Indian heritage artwork, solid metal balance, and German blue liquid ink technology for effortless writing with minimal pressure.
+                </p>
+
+                <div class="slide-actions-row">
+                  <button class="btn-pill-dark" data-open-product="viraasat">EXPLORE THE EDITION</button>
+                  <a href="#craftsmanship" class="btn-pill-outline">DISCOVER THE CRAFT</a>
+                </div>
+              </div>
+
+              <div class="slide-right-panel" data-open-product="viraasat" role="button" tabindex="0" aria-label="Open Viraasat Edition Details">
+                <img src="assets/viraasat.jpg" alt="InkDrop Viraasat Edition Roller Ball Pen">
+                <span class="slide-click-hint">Click to View Details &amp; Showcase &rarr;</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Bottom Slider Dots + Mini Arrows -->
+        <div class="slider-controls-bar">
+          <div class="slider-dots" id="sliderDots">
+            <button class="slider-dot active" data-goto="0" aria-label="Slide 1: Prachin Nakashi"></button>
+            <button class="slider-dot" data-goto="1" aria-label="Slide 2: Viraasat"></button>
+          </div>
+          <span class="slide-counter-label" id="slideCounterLabel">01 / 02 &mdash; Slide or click to inspect details</span>
+        </div>
+
+        <!-- Bottom 3-Column Feature Strip (Matches Mockup) -->
+        <div class="hero-bottom-pillars" id="heroBottomPillars">
+          <div class="hero-pillar-item">
+            <div class="pillar-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
               </svg>
-            </button>
-            <button class="btn-outline-dark" data-open-product="viraasat">
-              Explore Viraasat
-            </button>
+            </div>
+            <div>
+              <strong id="heroPillar1Title">THE CRAFTSMANSHIP</strong>
+              <span id="heroPillar1Text">Metal body inspired by traditional Indian Nakashi art</span>
+            </div>
           </div>
 
-          <!-- 4-Pillar Stats Grid (Fully visible 2x2 on mobile so Lifetime never clips) -->
-          <div class="hero-stats-grid">
-            <div class="hero-stat-card">
-              <span class="stat-val">18K</span>
-              <span class="stat-lbl">Gold Plated Nib</span>
+          <div class="hero-pillar-item">
+            <div class="pillar-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 3"></path>
+              </svg>
             </div>
-            <div class="hero-stat-card">
-              <span class="stat-val">02</span>
-              <span class="stat-lbl">Signature Editions</span>
-            </div>
-            <div class="hero-stat-card">
-              <span class="stat-val">42.8g</span>
-              <span class="stat-lbl">Balanced Brass</span>
-            </div>
-            <div class="hero-stat-card">
-              <span class="stat-val">Lifetime</span>
-              <span class="stat-lbl">Craft Guarantee</span>
+            <div>
+              <strong>0.7MM ROLLER POINT</strong>
+              <span>Super fine German roller refill with smooth blue liquid ink</span>
             </div>
           </div>
-        </div>
-      </div>
 
-      <div class="hero-right-panel">
-        <div class="hero-duo-showcase">
-          <div class="hero-photo-card" data-open-product="prachin" role="button" tabindex="0" aria-label="Open Prachin Nakashi Edition">
-            <img src="assets/prachin-nakashi.jpg" alt="InkDrop Prachin Nakashi Edition">
-            <div class="photo-caption">
-              <span class="caption-tag">EDITION 01</span>
-              <span class="caption-name">Prachin Nakashi &rarr;</span>
+          <div class="hero-pillar-item">
+            <div class="pillar-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
             </div>
-          </div>
-          <div class="hero-photo-card" data-open-product="viraasat" role="button" tabindex="0" aria-label="Open Viraasat Edition">
-            <img src="assets/viraasat.jpg" alt="InkDrop Viraasat Edition">
-            <div class="photo-caption">
-              <span class="caption-tag">EDITION 02</span>
-              <span class="caption-name">Viraasat Edition &rarr;</span>
+            <div>
+              <strong>THE PACKAGING</strong>
+              <span>Includes 1 Roller Pen, 1 Bookmark &amp; 1 Note Card in gift box</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Collection Toolbar, Filter Sidebar & Product Grid -->
+    <!-- THE TWO EDITIONS (Clean 2-Column Showcase — No Filter Section) -->
     <section class="collection-section" id="collection">
-      <!-- Top Toolbar -->
-      <div class="collection-toolbar">
-        <div class="toolbar-left">
-          <button class="mobile-filter-toggle" id="mobileFilterToggle">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line>
-              <line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line>
-              <line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line>
-            </svg>
-            Filters
-          </button>
-          <span class="product-count" id="productCountLabel">2 Products</span>
+      <div class="collection-header-row">
+        <div>
+          <span class="section-eyebrow">INKDROP SIGNATURE LINEUP</span>
+          <h2 class="section-heading">The Two Heritage Editions</h2>
         </div>
-
-        <div class="toolbar-right">
-          <label for="sortSelect" class="sort-label">Sort by:</label>
-          <select id="sortSelect" class="sort-select">
-            <option value="featured">Featured</option>
-            <option value="price-asc">Price: Low to High</option>
-            <option value="price-desc">Price: High to Low</option>
-          </select>
-        </div>
+        <span class="edition-count-note">Click either edition to view details, images &amp; showcase</span>
       </div>
 
-      <!-- Main Sidebar + Product Showcase Layout -->
-      <div class="collection-layout">
-        <!-- Sticky Filter Sidebar -->
-        <aside class="filter-sidebar" id="filterSidebar">
-          <div class="filter-card">
-            <div class="filter-card-header">
-              <span>Filter</span>
-              <button class="clear-filters-btn" id="clearFiltersBtn">Reset</button>
-            </div>
-
-            <div class="filter-group open">
-              <button class="filter-accordion-btn" type="button">
-                <span>Collection Edition</span>
-                <span class="acc-icon">&minus;</span>
-              </button>
-              <div class="filter-options">
-                <label class="filter-checkbox">
-                  <input type="checkbox" name="edition" value="prachin" checked>
-                  <span>PRACHIN NAKASHI</span>
-                </label>
-                <label class="filter-checkbox">
-                  <input type="checkbox" name="edition" value="viraasat" checked>
-                  <span>VIRAASAT EDITION</span>
-                </label>
-              </div>
-            </div>
-
-            <div class="filter-group open">
-              <button class="filter-accordion-btn" type="button">
-                <span>Finish &amp; Craft</span>
-                <span class="acc-icon">&minus;</span>
-              </button>
-              <div class="filter-options">
-                <label class="filter-checkbox">
-                  <input type="checkbox" name="finish" value="filigree" checked>
-                  <span class="swatch-dot" style="background: #9c6234;"></span>
-                  <span>ANTIQUE FILIGREE</span>
-                </label>
-                <label class="filter-checkbox">
-                  <input type="checkbox" name="finish" value="rosewood" checked>
-                  <span class="swatch-dot" style="background: #4e2d1d;"></span>
-                  <span>HERITAGE ROSEWOOD</span>
-                </label>
-              </div>
-            </div>
-
-            <div class="filter-group">
-              <button class="filter-accordion-btn" type="button">
-                <span>Availability</span>
-                <span class="acc-icon">+</span>
-              </button>
-              <div class="filter-options">
-                <label class="filter-checkbox">
-                  <input type="checkbox" checked disabled>
-                  <span>IN STOCK ATELIER</span>
-                </label>
-              </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1: Prachin Nakashi -->
+        <article class="collection-card" data-product="prachin">
+          <div class="card-media-box" data-open-product="prachin">
+            <img src="assets/prachin-nakashi.jpg" alt="InkDrop Prachin Nakashi Edition Roller Ball Pen" class="card-img-primary">
+            <div class="card-hover-overlay">
+              <span>View Details &amp; Images &rarr;</span>
             </div>
           </div>
-        </aside>
-
-        <!-- Right Column: Editorial Banner + 2 Product Cards -->
-        <div class="collection-main">
-
-          <!-- Full-Width Featured Video/Showcase Banner (Matching NOOE's Blade Alu Pen Banner) -->
-          <div class="editorial-video-banner" data-open-product="prachin" role="button" tabindex="0">
-            <div class="banner-media-bg">
-              <video class="banner-loop-video" autoplay muted loop playsinline poster="assets/prachin-nakashi.jpg" id="collectionBannerVideo">
-                <source src="assets/prachin-nakashi.mp4" type="video/mp4">
-              </video>
-              <img src="assets/prachin-nakashi.jpg" alt="Prachin Nakashi Showcase" class="banner-fallback-img">
+          <div class="card-info">
+            <div class="card-meta-row">
+              <span class="card-edition-label">NAKASHI CRAFT &bull; 0.7MM BLUE INK</span>
+              <span class="card-rating">32g Metal</span>
             </div>
-            <div class="banner-light-scrim"></div>
-            <div class="banner-overlay-content">
-              <span class="banner-kicker">SCROLL-TO-UNBOX EXPERIENCE</span>
-              <h2 class="banner-title">Prachin Nakashi Edition</h2>
-              <p class="banner-desc">Click any pen to open its interactive unboxing stage &amp; product showcase.</p>
-              <span class="banner-cta-pill">Open &amp; Unbox &rarr;</span>
+            <h3 class="card-title">PRACHIN NAKASHI EDITION</h3>
+            <p class="card-summary">
+              Precision German roller refill in a sculpted temple-arch keepsake box. Includes 1 Roller Pen, 1 Bookmark, and 1 Note Card.
+            </p>
+            <div class="card-bottom-row">
+              <div class="card-spec-mini">
+                <span>Refillable &bull; Right &amp; Left Hand &bull; Made in India</span>
+              </div>
+              <button class="btn-card-action" data-open-product="prachin">View Details</button>
             </div>
           </div>
+        </article>
 
-          <!-- Product Cards Grid -->
-          <div class="products-grid" id="productsGrid">
-            <!-- Product 1: Prachin Nakashi -->
-            <article class="collection-card" data-product="prachin" data-price="4499" data-finish="filigree">
-              <div class="card-media-box" data-open-product="prachin">
-                <span class="stock-pill in-stock">In Stock</span>
-                <img src="assets/prachin-nakashi.jpg" alt="InkDrop Prachin Nakashi Edition Pen and Carved Arch Box" class="card-img-primary">
-                <div class="card-hover-overlay">
-                  <span>Click to Unbox &amp; View Video &rarr;</span>
-                </div>
-              </div>
-              <div class="card-info">
-                <div class="card-meta-row">
-                  <span class="card-edition-label">ANTIQUE FILIGREE BRONZE</span>
-                  <span class="card-rating">&#9733; 4.9</span>
-                </div>
-                <h3 class="card-title">PRACHIN NAKASHI EDITION</h3>
-                <p class="card-summary">Intricately carved architectural filigree barrel in a sculpted temple-arch keepsake box.</p>
-                <div class="card-bottom-row">
-                  <span class="card-price">&#8377;4,499</span>
-                  <button class="btn-card-action" data-open-product="prachin">Open &amp; Unbox</button>
-                </div>
-              </div>
-            </article>
-
-            <!-- Product 2: Viraasat -->
-            <article class="collection-card" data-product="viraasat" data-price="3999" data-finish="rosewood">
-              <div class="card-media-box" data-open-product="viraasat">
-                <span class="stock-pill in-stock">In Stock</span>
-                <img src="assets/viraasat.jpg" alt="InkDrop Viraasat Edition Pen and Heritage Box" class="card-img-primary">
-                <div class="card-hover-overlay">
-                  <span>Click to Unbox &amp; Inspect &rarr;</span>
-                </div>
-              </div>
-              <div class="card-info">
-                <div class="card-meta-row">
-                  <span class="card-edition-label">HERITAGE ROSEWOOD &amp; GOLD</span>
-                  <span class="card-rating">&#9733; 4.9</span>
-                </div>
-                <h3 class="card-title">VIRAASAT EDITION</h3>
-                <p class="card-summary">Warm rosewood-toned silhouette with gold-plated clip, celebrating classical Indian artistry.</p>
-                <div class="card-bottom-row">
-                  <span class="card-price">&#8377;3,999</span>
-                  <button class="btn-card-action" data-open-product="viraasat">Open &amp; Unbox</button>
-                </div>
-              </div>
-            </article>
+        <!-- Product 2: Viraasat -->
+        <article class="collection-card" data-product="viraasat">
+          <div class="card-media-box" data-open-product="viraasat">
+            <img src="assets/viraasat.jpg" alt="InkDrop Viraasat Edition Roller Ball Pen" class="card-img-primary">
+            <div class="card-hover-overlay">
+              <span>View Details &amp; Images &rarr;</span>
+            </div>
           </div>
-
-          <p class="tax-disclaimer">
-            *All prices provided here are the maximum retail price (MRP) and inclusive of all taxes.
-          </p>
-        </div>
+          <div class="card-info">
+            <div class="card-meta-row">
+              <span class="card-edition-label">INDIAN HERITAGE &bull; 0.7MM BLUE INK</span>
+              <span class="card-rating">32g Metal</span>
+            </div>
+            <h3 class="card-title">VIRAASAT EDITION</h3>
+            <p class="card-summary">
+              Traditional Indian heritage design with German liquid ink technology. Includes 1 Roller Pen, 1 Bookmark, and 1 Note Card.
+            </p>
+            <div class="card-bottom-row">
+              <div class="card-spec-mini">
+                <span>Refillable &bull; Right &amp; Left Hand &bull; Made in India</span>
+              </div>
+              <button class="btn-card-action" data-open-product="viraasat">View Details</button>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- Editorial Craftsmanship Strip (Light Warm Stone) -->
+    <!-- Editorial Craftsmanship Strip (Light Sandstone + Authentic Specs) -->
     <section class="craft-strip-section" id="craftsmanship">
       <div class="craft-container">
         <div class="craft-header">
-          <span class="craft-eyebrow">SAVOIR-FAIRE &amp; HERITAGE</span>
+          <span class="craft-eyebrow">BUILT FOR EFFORTLESS WRITING</span>
           <h2 class="craft-title">Where Tradition Writes Timeless Tales</h2>
         </div>
 
         <div class="craft-pillars-grid">
           <div class="craft-pillar">
             <span class="pillar-num">01</span>
-            <h3>Temple-Arch Carving</h3>
-            <p>Each Prachin Nakashi barrel is relief-etched with classical floral and architectural scrollwork inspired by ancient Indian stone sanctuaries.</p>
+            <h3>German Roller Refill</h3>
+            <p>Water-based blue liquid ink flows through a super fine 0.7mm point for skip-free writing with minimal hand pressure.</p>
           </div>
           <div class="craft-pillar">
             <span class="pillar-num">02</span>
-            <h3>Precision German Ink Flow</h3>
-            <p>Paired with a finely tuned nib and sapphire-blue ink capillary feed for uninterrupted, velvet-smooth lines from the very first stroke.</p>
+            <h3>32g Metal Balance</h3>
+            <p>Round metal barrel measuring 14 &times; 1.2 &times; 14.5 cm, engineered for comfortable right-hand and left-hand grip.</p>
           </div>
           <div class="craft-pillar">
             <span class="pillar-num">03</span>
-            <h3>Weighted Brass Core</h3>
-            <p>Solid internal brass chassis balanced at 42.8g so the pen rests effortlessly in hand without wrist fatigue during long writing sessions.</p>
+            <h3>Complete Gifting Set</h3>
+            <p>Every presentation box arrives complete with 1 Roller Pen, 1 matching Bookmark, and 1 Note Card ready for gifting.</p>
           </div>
           <div class="craft-pillar">
             <span class="pillar-num">04</span>
-            <h3>Keepsake Collector Box</h3>
-            <p>Presented in custom sandstone-textured archival packaging with a recessed showcase window and gold foil InkDrop crest.</p>
+            <h3>Proudly Made in India</h3>
+            <p>Crafted with cultural Indian heritage motifs, celebrating timeless art in everyday writing instruments.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story-band" id="our-story">
+      <div class="story-inner">
+        <div class="story-logo-col">
+          <img src="assets/logo.jpg" alt="InkDrop Crest" class="story-crest-img">
+        </div>
+        <div class="story-text-col">
+          <span class="craft-eyebrow">OUR STORY</span>
+          <h2>A Tribute to India&rsquo;s Artistic Heritage</h2>
+          <p>
+            InkDrop brings classical Indian temple craftsmanship and timeless heritage motifs into everyday writing instruments. Each roller ball pen pairs authentic cultural artistry with German liquid-ink engineering so signing, journaling, and gifting feel ceremonial and effortless.
+          </p>
         </div>
       </div>
     </section>
@@ -413,88 +369,75 @@
   </main>
 
   <!-- ========================================================================
-       VIEW 2: PRODUCT DETAIL & STATIC SCROLL-TO-UNBOX EXPERIENCE (PDP)
-       Opens when the user clicks either product card
+       VIEW 2: PRODUCT DETAIL & VIDEO / UNBOXING SHOWCASE PAGE (PDP)
+       Opens when the user clicks either product
        ======================================================================== -->
   <section id="productDetailView" class="pdp-view" style="display: none;" aria-hidden="true">
 
     <!-- Sticky PDP Sub-Nav Bar -->
     <div class="pdp-subnav">
       <button class="back-to-collection-btn" id="backToCollectionBtn">
-        &larr; Back to Pen Collection
+        &larr; Back to Home Collection
       </button>
       <div class="pdp-quick-pills">
         <a href="#pdpGallery" class="quick-pill">Overview</a>
-        <a href="#pdpUnboxingTrack" class="quick-pill highlight-pill">Scroll-Unbox Theatre</a>
-        <a href="#pdpDetails" class="quick-pill">Details &amp; Specs</a>
-        <a href="#pdpReviews" class="quick-pill">Reviews</a>
+        <a href="#pdpUnboxingTrack" class="quick-pill highlight-pill">Showcase</a>
       </div>
     </div>
 
-    <!-- Top PDP Studio Gallery + Buy Box (NOOE-inspired 2-column layout) -->
+    <!-- Top PDP Studio Gallery + Overview Card -->
     <div class="pdp-hero-grid" id="pdpGallery">
-      <!-- Left: Studio Photo + Video Showcase -->
+      <!-- Left: Studio Packaging + Edition Images Gallery -->
       <div class="pdp-media-column">
         <div class="pdp-media-tabs">
           <button class="media-tab-btn active" id="tabPhotoBtn">Studio Packaging</button>
-          <button class="media-tab-btn" id="tabVideoBtn">Product Video Showcase</button>
+          <button class="media-tab-btn" id="tabImagesBtn">Images</button>
         </div>
 
         <div class="pdp-main-frame">
-          <!-- Photo View -->
+          <!-- Studio Packaging View -->
           <div class="pdp-photo-stage" id="pdpPhotoStage">
             <img src="assets/prachin-nakashi.jpg" alt="Selected InkDrop Pen" id="pdpMainImage">
           </div>
 
-          <!-- Video View (Plays assets/prachin-nakashi.mp4 or lets user test local >20MB video) -->
-          <div class="pdp-video-stage" id="pdpVideoStage" style="display: none;">
-            <video id="pdpProductVideo" controls playsinline poster="assets/prachin-nakashi.jpg">
-              <source src="assets/prachin-nakashi.mp4" type="video/mp4">
-            </video>
-            <div class="video-upload-helper" id="videoHelperBox">
-              <div class="video-helper-inner">
-                <span class="helper-badge">PRACHIN NAKASHI VIDEO SLOT</span>
-                <h4>Ready for <code>assets/prachin-nakashi.mp4</code></h4>
-                <p>
-                  Because GitHub supports your &gt;20MB video directly in your repository, place your file at <code>assets/prachin-nakashi.mp4</code> in your repo and it will play automatically here &amp; scrub on scroll.
-                </p>
-                <label class="btn-outline-dark local-video-label">
-                  <span>Preview Local Video File Now</span>
-                  <input type="file" id="localVideoInput" accept="video/mp4,video/webm,video/*" hidden>
-                </label>
-              </div>
+          <!-- Edition Images Gallery View -->
+          <div class="pdp-images-stage" id="pdpImagesStage" style="display: none;">
+            <div class="gallery-active-wrap">
+              <img src="assets/prachin-nakashi.jpg" alt="InkDrop Gallery Preview" id="pdpGalleryMainImage">
             </div>
+            <div class="gallery-thumbs-strip" id="pdpGalleryThumbs"></div>
           </div>
         </div>
 
         <div class="pdp-scroll-prompt-banner">
-          <span>&#8595; Scroll down below to unbox &amp; showcase the pen inside a pinned static window</span>
+          <span>&#8595; Scroll below for the continuous product showcase</span>
         </div>
       </div>
 
-      <!-- Right: Buy Box -->
+      <!-- Right: Full Product Overview -->
       <div class="pdp-buy-column">
         <div class="pdp-buy-card">
           <div class="pdp-rating-row">
-            <span class="pdp-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <span class="pdp-rating-text">4.9 (48 Verified Collectors)</span>
+            <span class="pdp-badge-pill" id="pdpFormBadge">ROLLER BALL PEN &bull; 0.7MM</span>
           </div>
 
           <h1 class="pdp-title" id="pdpTitle">PRACHIN NAKASHI EDITION</h1>
-          <p class="pdp-subtitle" id="pdpSubtitle">Antique Filigree Bronze &bull; Heritage Keepsake Box</p>
+          <p class="pdp-subtitle" id="pdpSubtitle">Cultural Heritage &bull; Nakashi Craft &bull; Traditional Indian Art</p>
 
-          <div class="pdp-price-row">
-            <span class="pdp-price" id="pdpPrice">&#8377;4,499</span>
-            <span class="pdp-mrp-tag">MRP (Inclusive of all taxes)</span>
+          <div class="pdp-highlight-chips" id="pdpHighlightChips">
+            <span>Blue Water-Based Ink</span>
+            <span>German Roller Refill</span>
+            <span>32g Metal Body</span>
+            <span>Made in India</span>
           </div>
 
           <p class="pdp-description" id="pdpDescription">
-            Hand-finished with temple-arch filigree relief over a solid brass core, presented in our sculpted sandstone keepsake box. Scroll below to experience the interactive unboxing sequence.
+            The INKDROP Prachin Nakashi Edition Premium Roller Ball Pen blends traditional artistry with modern functionality, featuring smooth-flowing blue ink and a precision German roller refill.
           </p>
 
           <!-- Edition Switcher Swatches -->
           <div class="pdp-option-block">
-            <span class="option-label">EDITION: <strong id="pdpEditionName">PRACHIN NAKASHI</strong></span>
+            <span class="option-label">SWITCH EDITION: <strong id="pdpEditionName">PRACHIN NAKASHI</strong></span>
             <div class="pdp-swatches">
               <button class="edition-swatch active" data-switch-pdp="prachin">
                 <span class="swatch-circle" style="background: linear-gradient(135deg, #c28753, #3b2314);"></span>
@@ -507,85 +450,36 @@
             </div>
           </div>
 
-          <!-- Nib Selection -->
-          <div class="pdp-option-block">
-            <span class="option-label">NIB POINT: <strong id="selectedNibLabel">MEDIUM (0.7MM)</strong></span>
-            <div class="nib-chips">
-              <button class="nib-chip" data-nib="FINE (0.5MM)">Fine 0.5mm</button>
-              <button class="nib-chip active" data-nib="MEDIUM (0.7MM)">Medium 0.7mm</button>
-              <button class="nib-chip" data-nib="STUB CALLIGRAPHY">Calligraphy Stub</button>
-            </div>
+          <!-- Included Components Box -->
+          <div class="included-box">
+            <span class="included-label">INCLUDED IN THE BOX</span>
+            <strong id="pdpIncludedText">1 Roller Pen, 1 Bookmark, 1 Note Card</strong>
           </div>
 
-          <!-- Gift Add-on (NOOE-inspired) -->
-          <label class="gift-addon-box">
-            <input type="checkbox" id="giftSleeveToggle">
-            <div class="gift-addon-text">
-              <strong>Add Royal Crest Wax Seal &amp; Personalized Card</strong>
-              <span>Custom gold-foil calligraphy message inside box</span>
-            </div>
-            <span class="gift-addon-price">+&#8377;499</span>
-          </label>
+          <!-- Action Button -->
+          <div class="pdp-cta-stack">
+            <button class="btn-primary-ink full-width pdp-add-btn" id="pdpAddToBagBtn">
+              ADD TO BAG
+            </button>
+          </div>
 
-          <button class="btn-primary-ink full-width pdp-add-btn" id="pdpAddToBagBtn">
-            ADD TO BAG &mdash; &#8377;4,499
-          </button>
-
-          <!-- 4 Guarantee Badges -->
+          <!-- 4 Authentic Spec Highlights -->
           <div class="pdp-guarantees-grid">
             <div class="guarantee-item">
               <span class="g-icon">&#10022;</span>
-              <span>Signature Heritage Design</span>
+              <span>Super Fine 0.7mm Point</span>
             </div>
             <div class="guarantee-item">
               <span class="g-icon">&#8635;</span>
-              <span>7-Day Easy Returns</span>
+              <span>Refillable German Refill</span>
             </div>
             <div class="guarantee-item">
               <span class="g-icon">&#9670;</span>
-              <span>Solid Brass Chassis</span>
+              <span>Right &amp; Left Hand Friendly</span>
             </div>
             <div class="guarantee-item">
               <span class="g-icon">&#9733;</span>
-              <span>Lifetime Craft Guarantee</span>
-            </div>
-          </div>
-
-          <!-- Collapsible Spec Accordions -->
-          <div class="pdp-accordions" id="pdpDetails">
-            <div class="pdp-acc-item open">
-              <button class="pdp-acc-btn" type="button">
-                <span>Craftsmanship &amp; Specifications</span>
-                <span class="acc-symbol">&minus;</span>
-              </button>
-              <div class="pdp-acc-content">
-                <ul id="pdpSpecList">
-                  <li><strong>Weight:</strong> 42.8g golden-ratio balanced brass body</li>
-                  <li><strong>Length:</strong> 141mm capped / 126mm uncapped</li>
-                  <li><strong>Nib &amp; Feed:</strong> 18K gold-plated German point with sapphire-blue ink converter</li>
-                  <li><strong>Box:</strong> Sculpted sandstone-cream keepsake presentation case</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="pdp-acc-item">
-              <button class="pdp-acc-btn" type="button">
-                <span>What&rsquo;s Inside the Keepsake Box</span>
-                <span class="acc-symbol">+</span>
-              </button>
-              <div class="pdp-acc-content">
-                <p>1x InkDrop Fountain Pen, 2x Royal Sapphire Ink Cartridges, 1x Piston Converter, and a numbered Certificate of Authenticity stamped with the InkDrop crest.</p>
-              </div>
-            </div>
-
-            <div class="pdp-acc-item">
-              <button class="pdp-acc-btn" type="button">
-                <span>Shipping &amp; Delivery</span>
-                <span class="acc-symbol">+</span>
-              </button>
-              <div class="pdp-acc-content">
-                <p>Complimentary insured courier across India. Dispatched within 24&ndash;48 hours in protective shock-proof outer packaging.</p>
-              </div>
+              <span>14 &times; 1.2 &times; 14.5 cm &bull; 32g</span>
             </div>
           </div>
         </div>
@@ -593,8 +487,7 @@
     </div>
 
     <!-- ======================================================================
-         STATIC PINNED SCROLL-TO-UNBOX THEATRE (Inside the Opened Product!)
-         Window remains static while user scrolls -> unboxes & showcases
+         CONTINUOUS AUTO-PLAYING VIDEO / SHOWCASE STAGE
          ====================================================================== -->
     <section class="pdp-unbox-track" id="pdpUnboxingTrack">
       <div class="pdp-sticky-theatre" id="pdpStickyTheatre">
@@ -605,54 +498,56 @@
           <div class="theatre-hud-left">
             <img src="assets/logo.jpg" alt="InkDrop" class="theatre-hud-logo">
             <div>
-              <span class="theatre-hud-kicker">STATIC SCROLL UNBOXING</span>
+              <span class="theatre-hud-kicker" id="theatreKicker">CONTINUOUS PRODUCT SHOWCASE</span>
               <h2 class="theatre-hud-title" id="theatreProductTitle">PRACHIN NAKASHI EDITION</h2>
             </div>
           </div>
 
           <div class="theatre-hud-right">
             <div class="theatre-mode-pill" id="theatreVideoModeBadge" style="display: none;">
-              <span>VIDEO SCRUB ACTIVE</span>
+              <span>AUTO-PLAYING VIDEO</span>
             </div>
+            <button class="theatre-auto-btn" id="theatreSoundBtn" style="display: none;">
+              <span id="soundBtnLabel">Unmute</span>
+            </button>
             <button class="theatre-auto-btn" id="theatreAutoPlayBtn">
-              <span id="autoPlayIcon">&#9654;</span>
-              <span id="autoPlayLabel">Auto Unbox</span>
+              <span id="autoPlayIcon">&#10074;&#10074;</span>
+              <span id="autoPlayLabel">Pause</span>
             </button>
           </div>
         </div>
 
         <!-- Central Static Stage -->
         <div class="theatre-stage-center">
-          <!-- Mode A: Real Video Scrubbing (Activates if assets/prachin-nakashi.mp4 exists or user previews local MP4) -->
+          <!-- Mode A: Continuous Auto-Playing Video (Replaces animation when video is present) -->
           <div class="theatre-video-scrub-layer" id="theatreVideoScrubLayer" style="display: none;">
-            <video id="scrollScrubVideo" muted playsinline preload="auto" poster="assets/prachin-nakashi.jpg">
+            <video id="scrollScrubVideo" autoplay muted loop playsinline preload="auto" poster="assets/prachin-nakashi.jpg">
               <source src="assets/prachin-nakashi.mp4" type="video/mp4">
             </video>
           </div>
 
-          <!-- Mode B: Interactive Layered Photo & 3D Anatomy Unboxing (Works immediately for both pens) -->
+          <!-- Mode B: Auto-Playing Interactive Showcase (Default until video is added) -->
           <div class="theatre-interactive-layer" id="theatreInteractiveLayer">
-            <!-- Warm Spotlight Halo -->
             <div class="stage-warm-halo"></div>
 
-            <!-- The Keepsake Box Frame (Slides open / separates during scroll) -->
+            <!-- Heritage Gift Box Frame -->
             <div class="unbox-package-frame" id="unboxPackageFrame">
               <div class="package-outer-shadow"></div>
               <div class="package-back-tray">
                 <div class="tray-velvet-lining">
                   <img src="assets/logo.jpg" alt="InkDrop Crest" class="tray-crest-watermark">
-                  <span class="tray-motto" id="trayMottoText">PRACHIN NAKASHI &bull; INDIA'S HERITAGE</span>
+                  <span class="tray-motto" id="trayMottoText">INCLUDES 1 ROLLER PEN, 1 BOOKMARK &amp; 1 NOTE CARD</span>
                 </div>
               </div>
               <div class="package-front-cover" id="packageFrontCover">
                 <img src="assets/prachin-nakashi.jpg" alt="Packaging Cover" id="packageCoverImage">
                 <div class="package-seal-ribbon" id="packageSealRibbon">
-                  <span>INKDROP SEAL</span>
+                  <span>INKDROP INDIA</span>
                 </div>
               </div>
             </div>
 
-            <!-- The Pen Showcase & Exploded Components (Emerges & Deconstructs) -->
+            <!-- Roller Ball Pen Showcase & Deconstructed Components -->
             <div class="unbox-pen-showcase" id="unboxPenShowcase">
               <div class="pen-components-row" id="penComponentsRow">
                 <!-- 1. Crown Finial -->
@@ -661,7 +556,7 @@
                     <span class="ruby-stone"></span>
                   </div>
                 </div>
-                <!-- 2. Ornate Cap -->
+                <!-- 2. Ornate Metal Cap -->
                 <div class="comp-piece comp-cap" id="compCap">
                   <div class="cap-shell" id="theatreCapShell">
                     <div class="cap-clip">
@@ -670,29 +565,28 @@
                     <div class="cap-engraved-band">INKDROP</div>
                   </div>
                 </div>
-                <!-- 3. 18K Nib & Grip -->
+                <!-- 3. 0.7mm German Rollerball Tip -->
                 <div class="comp-piece comp-nib" id="compNib">
                   <div class="grip-cone"></div>
-                  <svg viewBox="0 0 100 50" class="nib-horizontal-svg">
+                  <svg viewBox="0 0 100 40" class="nib-horizontal-svg">
                     <defs>
-                      <linearGradient id="nibGoldH" x1="0" y1="0" x2="1" y2="1">
+                      <linearGradient id="rollerSteel" x1="0" y1="0" x2="0" y2="1">
                         <stop offset="0%" stop-color="#fbeea4"/>
-                        <stop offset="45%" stop-color="#c99e2c"/>
+                        <stop offset="50%" stop-color="#c99e2c"/>
                         <stop offset="100%" stop-color="#8c6710"/>
                       </linearGradient>
                     </defs>
-                    <polygon points="0,8 65,12 100,25 65,38 0,42" fill="url(#nibGoldH)" stroke="#7a580b" stroke-width="1.2"/>
-                    <line x1="45" y1="25" x2="100" y2="25" stroke="#18202e" stroke-width="1.6"/>
-                    <circle cx="43" cy="25" r="3.5" fill="#18202e"/>
+                    <polygon points="0,7 48,12 84,17 84,23 48,28 0,33" fill="url(#rollerSteel)" stroke="#7a580b" stroke-width="1"/>
+                    <circle cx="88" cy="20" r="4.5" fill="#17427d" stroke="#d4af37" stroke-width="1"/>
                   </svg>
                 </div>
-                <!-- 4. Sapphire Ink Chamber -->
+                <!-- 4. German Liquid Blue Ink Refill -->
                 <div class="comp-piece comp-chamber" id="compChamber">
                   <div class="chamber-glass">
                     <div class="chamber-sapphire-ink"></div>
                   </div>
                 </div>
-                <!-- 5. Weighted Barrel -->
+                <!-- 5. 32g Metal Round Barrel -->
                 <div class="comp-piece comp-barrel" id="compBarrel">
                   <div class="barrel-body" id="theatreBarrelBody"></div>
                   <div class="barrel-end-trim"></div>
@@ -700,32 +594,32 @@
               </div>
             </div>
 
-            <!-- Light-Theme Engineering Callouts (Phase 4) -->
+            <!-- Engineering Callouts -->
             <div class="theatre-callouts" id="theatreCallouts">
               <div class="callout-pill callout-1">
                 <span class="callout-dot"></span>
                 <div>
-                  <strong>Hand-Etched Relief Cap</strong>
-                  <span>Balanced brass with sapphire drop clip</span>
+                  <strong>Round Metal Body (32g)</strong>
+                  <span>14 &times; 1.2 &times; 14.5 cm balanced form</span>
                 </div>
               </div>
               <div class="callout-pill callout-2">
                 <span class="callout-dot"></span>
                 <div>
-                  <strong>18K Gold-Plated Nib</strong>
-                  <span>Fluid sapphire-blue capillary feed</span>
+                  <strong>0.7mm German Roller Refill</strong>
+                  <span>Super fine point &bull; Blue water-based ink</span>
                 </div>
               </div>
               <div class="callout-pill callout-3">
                 <span class="callout-dot"></span>
                 <div>
-                  <strong>42.8g Heritage Barrel</strong>
-                  <span>Ergonomic weight for effortless prose</span>
+                  <strong>Complete Gift Set</strong>
+                  <span>1 Roller Pen, 1 Bookmark &amp; 1 Note Card</span>
                 </div>
               </div>
             </div>
 
-            <!-- Parchment Calligraphy Finale (Phase 5) -->
+            <!-- Note Card & Smooth Blue Ink Stroke Finale -->
             <div class="theatre-parchment" id="theatreParchment">
               <div class="parchment-card">
                 <svg viewBox="0 0 560 150" class="flourish-svg">
@@ -733,25 +627,25 @@
                 </svg>
                 <div class="parchment-stamp">
                   <img src="assets/logo.jpg" alt="InkDrop Seal">
-                  <span>WHERE TRADITION WRITES TIMELESS TALES</span>
+                  <span>SMOOTH BLUE LIQUID INK &bull; MINIMAL PRESSURE</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Bottom Stage Scrubber & Phase Indicators -->
+        <!-- Bottom Stage Scrubber -->
         <div class="theatre-bottom-hud">
           <div class="theatre-phase-caption" id="theatrePhaseCaption">
-            01 &bull; Keepsake Box Sealed &mdash; Scroll down to unbox
+            01 &bull; Keepsake Box &mdash; Auto-Playing Showcase
           </div>
 
           <div class="theatre-phases-row">
-            <button class="t-phase-btn active" data-tphase="0">01 Sealed Box</button>
-            <button class="t-phase-btn" data-tphase="1">02 Unveiling</button>
+            <button class="t-phase-btn active" data-tphase="0">01 Gift Box</button>
+            <button class="t-phase-btn" data-tphase="1">02 Unveil</button>
             <button class="t-phase-btn" data-tphase="2">03 Showcase</button>
-            <button class="t-phase-btn" data-tphase="3">04 Anatomy</button>
-            <button class="t-phase-btn" data-tphase="4">05 Writing</button>
+            <button class="t-phase-btn" data-tphase="3">04 Specs</button>
+            <button class="t-phase-btn" data-tphase="4">05 Blue Ink</button>
           </div>
 
           <div class="theatre-scrubber-bar">
@@ -761,82 +655,37 @@
       </div>
     </section>
 
-    <!-- PDP Reviews Section (NOOE-inspired Light Cards) -->
-    <section class="pdp-reviews-section" id="pdpReviews">
-      <div class="reviews-header">
-        <div>
-          <span class="craft-eyebrow">COLLECTOR IMPRESSIONS</span>
-          <h2>Customer Reviews</h2>
-        </div>
-        <div class="reviews-score-box">
-          <strong>4.9 / 5</strong>
-          <span>Based on 48 Verified Collectors</span>
-        </div>
-      </div>
-
-      <div class="reviews-grid">
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <span class="verified-tag">Verified Buyer</span>
-          </div>
-          <h4>&ldquo;The carved temple box and filigree weight feel extraordinary.&rdquo;</h4>
-          <p>Gifted the Prachin Nakashi Edition to my father. The unboxing feels ceremonial and the nib glides smoothly right out of the tray.</p>
-          <span class="reviewer-name">Aarav Mehta &bull; Mumbai</span>
-        </article>
-
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <span class="verified-tag">Verified Buyer</span>
-          </div>
-          <h4>&ldquo;Viraasat is a true tribute to Indian heritage.&rdquo;</h4>
-          <p>Love the warm rosewood tone and subtle gold clip. Balanced beautifully in hand for daily journaling.</p>
-          <span class="reviewer-name">Ananya Rao &bull; Bengaluru</span>
-        </article>
-
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <span class="verified-tag">Verified Buyer</span>
-          </div>
-          <h4>&ldquo;Heirloom build without feeling overly flashy.&rdquo;</h4>
-          <p>The sapphire ink flow is consistent and rich. Easily rivals European pens twice its price.</p>
-          <span class="reviewer-name">Vikramaditya Sen &bull; New Delhi</span>
-        </article>
-      </div>
-    </section>
-
   </section>
 
-  <!-- Light Warm-Stone Newsletter Band -->
+  <!-- Light Warm-Stone Newsletter & Inquiry Band -->
   <section class="newsletter-band" id="newsletter">
     <div class="newsletter-inner">
-      <span class="newsletter-eyebrow">PRIVATE ARCHIVE INVITATION</span>
-      <h2>Get exclusive access to new editions, ink releases &amp; private engravings</h2>
+      <span class="newsletter-eyebrow">INKDROP INQUIRIES &amp; UPDATES</span>
+      <h2>Connect with InkDrop for gifting, bulk orders &amp; new edition releases</h2>
       <form class="newsletter-form" id="newsletterForm">
         <input type="email" placeholder="Enter your email to register" required aria-label="Email address">
         <button type="submit">SUBMIT</button>
       </form>
-      <p class="newsletter-note" id="newsletterMessage">We respect your privacy. Only atelier announcements and numbered edition drops.</p>
+      <p class="newsletter-note" id="newsletterMessage">Packer Contact: Manu InkDrop &bull; 482 Sudama Nagar Main Road, Indore &bull; +91 89625 61766</p>
     </div>
   </section>
 
-  <!-- Light 4-Column Editorial Footer (NOOE-inspired) -->
+  <!-- Light 4-Column Editorial Footer (Authentic Client Details) -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-col-brand">
         <div class="footer-logo-row">
           <img src="assets/logo.jpg" alt="InkDrop" class="footer-crest">
           <div>
-            <strong>InkDrop</strong>
-            <span>Haute &Eacute;criture &amp; Heritage</span>
+            <strong>INKDROP</strong>
+            <span>Fine Heritage Writing Instruments</span>
           </div>
         </div>
         <p class="footer-address">
-          InkDrop Writing Atelier Pvt. Ltd.<br>
-          Connaught Place, New Delhi 110001, India<br>
-          concierge@inkdrop.in
+          Packer: Manu InkDrop<br>
+          482 Sudama Nagar Main Road, Indore<br>
+          Contact: +91 89625 61766<br>
+          Manufacturer: Kalista Pens &bull; India
         </p>
       </div>
 
@@ -844,19 +693,19 @@
         <h5>THE EDITIONS</h5>
         <a href="#collection" data-open-product="prachin">Prachin Nakashi Edition</a>
         <a href="#collection" data-open-product="viraasat">Viraasat Edition</a>
-        <a href="#craftsmanship">Heritage Craftsmanship</a>
+        <a href="#craftsmanship">The Craft</a>
       </div>
 
       <div class="footer-col">
-        <h5>CLIENT CARE</h5>
-        <a href="#newsletter">Private Concierge</a>
-        <a href="#craftsmanship">Lifetime Craft Guarantee</a>
-        <a href="#collection">Care &amp; Ink Refills</a>
+        <h5>SPECIFICATIONS</h5>
+        <a href="#craftsmanship">0.7mm German Roller Refill</a>
+        <a href="#craftsmanship">Blue Water-Based Liquid Ink</a>
+        <a href="#our-story">Our Heritage Story</a>
       </div>
 
       <div class="footer-col">
-        <h5>REGION</h5>
-        <div class="region-pill">INDIA (INR &#8377;)</div>
+        <h5>ORIGIN</h5>
+        <div class="region-pill">COUNTRY OF ORIGIN: INDIA</div>
         <p class="footer-copy">&copy; 2026 InkDrop. All Rights Reserved.</p>
       </div>
     </div>
